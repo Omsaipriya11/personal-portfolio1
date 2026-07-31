@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om Sai Priya G | Computer Science Student & Full Stack Developer</title>
+    <meta name="description" content="Personal portfolio of Om Sai Priya G - Computer Science Student, Full Stack Developer, and Python Enthusiast featuring projects, skills, education timeline, and achievements.">
+    <meta name="keywords" content="Om Sai Priya G, Computer Science Student, Full Stack Developer, Python Enthusiast, Portfolio, Web Developer, Software Engineer">
+    <meta name="author" content="Om Sai Priya G">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Om Sai Priya G | Portfolio">
+    <meta property="og:description" content="Computer Science Student, Full Stack Developer & Python Enthusiast showcasing projects, skills, and achievements.">
+    <meta property="og:image" content="assets/profile.jpg">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Background Glowing Ambient Orbs -->
+    <div class="ambient-glow orb-1"></div>
+    <div class="ambient-glow orb-2"></div>
+    <div class="ambient-glow orb-3"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#hero" class="nav-logo" id="nav-logo-link">
+                <span class="logo-icon"><i class="fa-solid fa-code"></i></span>
+                Om Sai Priya<span class="logo-dot">.</span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#hero" class="nav-link active-link" id="link-hero">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link" id="link-about">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+                    <li class="nav-item"><a href="#education" class="nav-link" id="link-education">Education</a></li>
+                    <li class="nav-item"><a href="#achievements" class="nav-link" id="link-achievements">Achievements</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                </ul>
+
+                <button class="nav-close" id="nav-close" aria-label="Close navigation menu">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="nav-actions">
+                <!-- Dark/Light Theme Toggle -->
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle Theme">
+                    <i class="fa-solid fa-moon theme-icon-dark"></i>
+                    <i class="fa-solid fa-sun theme-icon-light"></i>
+                </button>
+
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-toggle-btn" id="nav-toggle" aria-label="Open navigation menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Section 1: Hero Section -->
+        <section class="hero section" id="hero">
+            <div class="hero-container container grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span> Available for Internships & Projects
+                    </div>
+
+                    <h3 class="hero-subtitle">Hello, I'm</h3>
+                    <h1 class="hero-title">Om Sai Priya G</h1>
+                    
+                    <h2 class="hero-role">
+                        I am a <span class="typed-text" id="typed-text" data-words='["Computer Science Student", "Full Stack Developer", "Python Enthusiast"]'></span><span class="cursor">&nbsp;</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        Passionate Computer Science student dedicated to crafting elegant web applications, solving complex algorithmic problems, and leveraging Python & AI technologies to build impactful digital solutions.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary" id="btn-view-projects">
+                            <span>View Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="assets/resume.pdf" class="btn btn-glass" id="btn-download-resume" download="Om_Sai_Priya_Resume.pdf">
+                            <span>Download CV</span>
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline" id="btn-contact-hero">
+                            <span>Contact Me</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <span class="social-label">Connect with me:</span>
+                        <div class="social-links">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub Profile" title="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile" title="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LeetCode Profile" title="LeetCode">
+                                <i class="fa-solid fa-code"></i>
+                            </a>
+                            <a href="mailto:omsaipriya1110@gmail.com" class="social-icon" aria-label="Send Email" title="Email">
+                                <i class="fa-solid fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="hero-img-card glass-card">
+                        <div class="img-glow-border"></div>
+                        <img src="assets/profile.jpg" alt="Om Sai Priya G - Profile Picture" class="hero-img" id="hero-profile-img">
+                        
+                        <!-- Floating Glass Badges -->
+                        <div class="floating-badge badge-1 glass-card">
+                            <div class="badge-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="badge-text">
+                                <strong>B.E. CSE Undergraduate</strong>
+                                <span>Batch of 2028</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge badge-2 glass-card">
+                            <div class="badge-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                            <div class="badge-text">
+                                <strong>CGPA 8.49</strong>
+                                <span>Prathyusha Engineering College</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: About Me Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get To Know Me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-container grid">
+                    <div class="about-card glass-card">
+                        <div class="about-text-content">
+                            <h3 class="about-heading">Driven by curiosity, fueled by code.</h3>
+                            <p class="about-description">
+                                Hi! I'm <strong>Om Sai Priya G</strong>, a dedicated B.E. Computer Science Engineering student at <strong>Prathyusha Engineering College</strong> (Batch of 2028) with a current CGPA of <strong>8.49</strong>.
+                            </p>
+                            <p class="about-description">
+                                I recently worked as a <strong>Full Stack Development Intern at CodeAlpha</strong>, where I gained hands-on experience building web applications like <em>ConnectHub</em> and <em>ShopEasy</em>. My passion lies in creating clean UI designs, solving algorithmic challenges, and mastering full-stack web technologies.
+                            </p>
+
+                            <div class="about-info-grid">
+                                <div class="info-item">
+                                    <span class="info-title"><i class="fa-solid fa-user-graduate"></i> Degree:</span>
+                                    <span class="info-value">B.E. Computer Science Engineering</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-title"><i class="fa-solid fa-building-columns"></i> College:</span>
+                                    <span class="info-value">Prathyusha Engineering College</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-title"><i class="fa-solid fa-star"></i> CGPA:</span>
+                                    <span class="info-value highlight-text">8.49 / 10.0</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-title"><i class="fa-solid fa-briefcase"></i> Experience:</span>
+                                    <span class="info-value">CodeAlpha Full Stack Intern</span>
+                                </div>
+                            </div>
+
+                            <div class="about-tags">
+                                <span class="tag"><i class="fa-solid fa-check"></i> CodeAlpha Intern</span>
+                                <span class="tag"><i class="fa-solid fa-check"></i> Full Stack Web</span>
+                                <span class="tag"><i class="fa-solid fa-check"></i> ConnectHub & ShopEasy</span>
+                                <span class="tag"><i class="fa-solid fa-check"></i> Python & Web Developer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats-grid grid">
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                            <h3 class="stat-number" data-target="2028">0</h3>
+                            <p class="stat-title">Graduation Year</p>
+                            <span class="stat-desc">B.E. CSE</span>
+                        </div>
+
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+                            <h3 class="stat-number" data-target="8">0</h3>
+                            <p class="stat-title">CGPA (8.49)</p>
+                            <span class="stat-desc">Prathyusha Engineering College</span>
+                        </div>
+
+                        <div class="stat-card glass-card">
+                            <div class="stat-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <h3 class="stat-number" data-target="1">0</h3>
+                            <p class="stat-title">CodeAlpha Internship</p>
+                            <span class="stat-desc">Full Stack Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Technical Toolkit</span>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-container grid">
+                    <!-- Column 1: Core Programming & Backend -->
+                    <div class="skills-group glass-card">
+                        <div class="skills-group-header">
+                            <i class="fa-solid fa-code-branch group-icon"></i>
+                            <h3 class="skills-group-title">Languages & Backend</h3>
+                        </div>
+
+                        <div class="skills-list">
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-python"></i> Python</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="progress-line" data-percent="90%">
+                                    <span class="progress-fill"></span>
+                                </div>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-java"></i> Java / C++</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="progress-line" data-percent="85%">
+                                    <span class="progress-fill"></span>
+                                </div>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-node-js"></i> Node.js & Express</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="progress-line" data-percent="80%">
+                                    <span class="progress-fill"></span>
+                                </div>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-database"></i> SQL & PostgreSQL</span>
+                                    <span class="skill-percentage">82%</span>
+                                </div>
+                                <div class="progress-line" data-percent="82%">
+                                    <span class="progress-fill"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Web & Frontend Technologies -->
+                    <div class="skills-group glass-card">
+                        <div class="skills-group-header">
+                            <i class="fa-solid fa-laptop-code group-icon"></i>
+                            <h3 class="skills-group-title">Frontend Development</h3>
+                        </div>
+
+                        <div class="skills-list">
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-html5"></i> HTML5 & CSS3</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="progress-line" data-percent="95%">
+                                    <span class="progress-fill"></span>
+                                </div>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="progress-line" data-percent="88%">
+                                    <span class="progress-fill"></span>
+                                </div>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-react"></i> React.js</span>
+                                    <span class="skill-percentage">82%</span>
+                                </div>
+                                <div class="progress-line" data-percent="82%">
+                                    <span class="progress-fill"></span>
+                                </div>
+                            </div>
+
+                            <div class="skill-bar">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-paint-brush"></i> Responsive UI Design</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="progress-line" data-percent="90%">
+                                    <span class="progress-fill"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Framework Badges -->
+                <div class="tools-container glass-card margin-top-lg">
+                    <h3 class="tools-title"><i class="fa-solid fa-screwdriver-wrench"></i> Developer Tools & Workflow</h3>
+                    <div class="tools-badges">
+                        <div class="tool-badge"><i class="fa-brands fa-git-alt"></i> Git</div>
+                        <div class="tool-badge"><i class="fa-brands fa-github"></i> GitHub</div>
+                        <div class="tool-badge"><i class="fa-solid fa-terminal"></i> VS Code</div>
+                        <div class="tool-badge"><i class="fa-brands fa-figma"></i> Figma</div>
+                        <div class="tool-badge"><i class="fa-brands fa-docker"></i> Docker (Basic)</div>
+                        <div class="tool-badge"><i class="fa-solid fa-bolt"></i> REST APIs</div>
+                        <div class="tool-badge"><i class="fa-brands fa-linux"></i> Linux CLI</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Recent Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Full Stack MERN</button>
+                </div>
+
+                <div class="projects-grid grid">
+                    <!-- Project 1: ConnectHub -->
+                    <div class="project-card glass-card" data-category="web">
+                        <div class="project-img-wrapper">
+                            <div class="project-category-tag"><i class="fa-solid fa-users"></i> MERN Stack</div>
+                            <div class="project-img-placeholder gradient-1">
+                                <i class="fa-solid fa-network-wired project-placeholder-icon"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">ConnectHub</h3>
+                            <p class="project-description">
+                                A social media web application with user authentication, profile management, post creation, likes, comments, and a responsive modern UI.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>MongoDB</span>
+                                <span>Express</span>
+                                <span>React</span>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Omsaipriya11/connecthub" target="_blank" rel="noopener noreferrer" class="btn-link" title="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://github.com/Omsaipriya11/connecthub" target="_blank" rel="noopener noreferrer" class="btn-link btn-link-primary" title="View Code & Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: ShopEasy -->
+                    <div class="project-card glass-card" data-category="web">
+                        <div class="project-img-wrapper">
+                            <div class="project-category-tag"><i class="fa-solid fa-cart-shopping"></i> MERN Stack</div>
+                            <div class="project-img-placeholder gradient-2">
+                                <i class="fa-solid fa-bag-shopping project-placeholder-icon"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">ShopEasy</h3>
+                            <p class="project-description">
+                                An e-commerce web application with product management, shopping cart, authentication, and a responsive user interface.
+                            </p>
+                            <div class="project-tech-stack">
+                                <span>MongoDB</span>
+                                <span>Express</span>
+                                <span>React</span>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Omsaipriya11/codealpha_tasks" target="_blank" rel="noopener noreferrer" class="btn-link" title="GitHub Repository">
+                                    <i class="fa-brands fa-github"></i> GitHub
+                                </a>
+                                <a href="https://github.com/Omsaipriya11/codealpha_tasks" target="_blank" rel="noopener noreferrer" class="btn-link btn-link-primary" title="View Code & Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Education Timeline -->
+        <section class="education section" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Academic Journey</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Education Item 1 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-day"></i> 2024 - 2028</span>
+                            <h3 class="timeline-title">B.E. Computer Science Engineering</h3>
+                            <h4 class="timeline-institution"><i class="fa-solid fa-building-columns"></i> Prathyusha Engineering College</h4>
+                            <p class="timeline-text">
+                                Pursuing Bachelor of Engineering in Computer Science. Coursework includes Data Structures & Algorithms, Web Engineering, Database Management Systems, Operating Systems, and Python Programming.
+                            </p>
+                            <div class="timeline-badge">CGPA: 8.49 / 10.0</div>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 2 -->
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-day"></i> 2022 - 2024</span>
+                            <h3 class="timeline-title">Higher Secondary Education (MPC Stream)</h3>
+                            <h4 class="timeline-institution"><i class="fa-solid fa-building-columns"></i> State Higher Secondary Board</h4>
+                            <p class="timeline-text">
+                                Specialized in Mathematics, Physics, and Chemistry (MPC). Developed strong analytical reasoning and scientific foundations.
+                            </p>
+                            <div class="timeline-badge">Distinction</div>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 3 -->
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-day"></i> Completed 2022</span>
+                            <h3 class="timeline-title">Secondary School Certificate (Class X)</h3>
+                            <h4 class="timeline-institution"><i class="fa-solid fa-building-columns"></i> High School Certificate Board</h4>
+                            <p class="timeline-text">
+                                Graduated with academic excellence, developing core foundations in Mathematics, Science, and Information Technology.
+                            </p>
+                            <div class="timeline-badge">First Class with Distinction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Achievements Section -->
+        <section class="achievements section" id="achievements">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Milestones & Recognitions</span>
+                    <h2 class="section-title">Achievements & Certifications</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="achievements-grid grid">
+                    <!-- Achievement Card 1 -->
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon-wrapper">
+                            <i class="fa-solid fa-briefcase achievement-icon"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">Full Stack Development Intern</h3>
+                            <span class="achievement-issuer"><i class="fa-solid fa-award"></i> CodeAlpha Internship Program</span>
+                            <p class="achievement-desc">
+                                Successfully completed a Full Stack Web Development internship at CodeAlpha, building real-world projects such as ConnectHub and ShopEasy.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement Card 2 -->
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon-wrapper">
+                            <i class="fa-solid fa-certificate achievement-icon"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">Python for Data Science & Web</h3>
+                            <span class="achievement-issuer"><i class="fa-solid fa-award"></i> Certified Technical Program</span>
+                            <p class="achievement-desc">
+                                Mastered Python data structures, object-oriented design, web scraping, and API development.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement Card 3 -->
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon-wrapper">
+                            <i class="fa-solid fa-laptop-code achievement-icon"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">Full Stack Web Development</h3>
+                            <span class="achievement-issuer"><i class="fa-solid fa-award"></i> Online Specialization</span>
+                            <p class="achievement-desc">
+                                Completed comprehensive coursework in HTML5, CSS3, modern JavaScript, Node.js, and DB design.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Achievement Card 4 -->
+                    <div class="achievement-card glass-card">
+                        <div class="achievement-icon-wrapper">
+                            <i class="fa-solid fa-code-commit achievement-icon"></i>
+                        </div>
+                        <div class="achievement-content">
+                            <h3 class="achievement-title">50+ Coding Problems Solved</h3>
+                            <span class="achievement-issuer"><i class="fa-solid fa-award"></i> LeetCode & HackerRank</span>
+                            <p class="achievement-desc">
+                                Solved 50+ coding problems on LeetCode while strengthening my understanding of Data Structures and Algorithms.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Contact Form Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-container grid">
+                    <!-- Contact Information Cards -->
+                    <div class="contact-info">
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-icon-box">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4 class="contact-card-title">Email Me</h4>
+                                <a href="mailto:omsaipriya1110@gmail.com" class="contact-link">omsaipriya1110@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-icon-box">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4 class="contact-card-title">Location</h4>
+                                <span class="contact-text">India</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-icon-box">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4 class="contact-card-title">Response Time</h4>
+                                <span class="contact-text">Within 24 Hours</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper glass-card">
+                        <h3 class="form-heading"><i class="fa-solid fa-paper-plane"></i> Send Me a Message</h3>
+                        <p class="form-subheading">Have a project idea, question, or internship opportunity? Drop me a message below!</p>
+
+                        <form id="contact-form" class="contact-form" novalidate>
+                            <div class="form-group-row grid">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Your Name</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-user input-icon"></i>
+                                        <input type="text" id="name" name="name" class="form-input" placeholder="e.g. John Doe" required>
+                                    </div>
+                                    <span class="error-msg" id="name-error">Please enter your name.</span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Your Email</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-envelope input-icon"></i>
+                                        <input type="email" id="email" name="email" class="form-input" placeholder="e.g. john@example.com" required>
+                                    </div>
+                                    <span class="error-msg" id="email-error">Please enter a valid email.</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-tag input-icon"></i>
+                                    <input type="text" id="subject" name="subject" class="form-input" placeholder="e.g. Internship Inquiry / Web Project" required>
+                                </div>
+                                <span class="error-msg" id="subject-error">Please enter a subject.</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-message input-icon textarea-icon"></i>
+                                    <textarea id="message" name="message" class="form-input form-textarea" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <span class="error-msg" id="message-error">Please write your message.</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="btn-submit">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <!-- Success Toast / Alert Message -->
+                        <div id="form-toast" class="form-toast glass-card hidden">
+                            <i class="fa-solid fa-circle-check toast-icon"></i>
+                            <div class="toast-content">
+                                <strong>Message Sent Successfully!</strong>
+                                <p>Thank you for reaching out, Om Sai Priya will respond to you shortly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">
+                    Om Sai Priya<span>.</span>
+                </a>
+                <p class="footer-tagline">Computer Science Student & Full Stack Web Developer</p>
+                
+                <ul class="footer-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="footer-socials">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-social-icon" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-icon" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="footer-social-icon" title="LeetCode"><i class="fa-solid fa-code"></i></a>
+                    <a href="mailto:omsaipriya1110@gmail.com" class="footer-social-icon" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+
+                <p class="footer-copyright">
+                    &copy; 2026 <strong>Om Sai Priya G</strong>. Designed & Built with <i class="fa-solid fa-heart heart-icon"></i> using HTML, CSS & JavaScript.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll-to-Top Button -->
+    <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll back to top" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
